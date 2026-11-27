@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Булочная «Тёплый хлеб»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__icon">🥐</span>
+                <span class="logo__text">Булочная «Тёплый хлеб»</span>
+            </a>
+            <nav class="main-nav" aria-label="Основная навигация">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#catalog" class="nav-link">Каталог</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">О нас</a></li>
+                    <li class="nav-item"><a href="#contacts" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="btn btn--primary" id="orderBtn">Сделать заказ</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <h1 class="hero__title">Свежая выпечка каждое утро</h1>
+                <p class="hero__subtitle">Ржаной и пшеничный хлеб, круассаны, булочки с корицей — по семейным рецептам с 1998 года.</p>
+                <a href="#catalog" class="btn btn--large">Смотреть каталог</a>
+            </div>
+        </section>
+
+        <section id="catalog" class="catalog">
+            <div class="container">
+                <h2 class="section-title">Каталог</h2>
+                <div class="catalog__grid" id="catalogGrid">
+                    <!-- карточки заполняются из script.js -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about__inner">
+                <div class="about__text">
+                    <h2 class="section-title">О нас</h2>
+                    <p>Печём на закваске, без улучшителей и готовых смесей. Мука — от местных мельниц, масло — только сливочное. Каждую ночь замес, к утру — горячий хлеб на витрине.</p>
+                    <p>Открыты с 7:30 до 20:00 без выходных.</p>
+                </div>
+                <div class="about__image">
+                    <img src="images/bakery-interior.jpg" alt="Интерьер булочной" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2 class="section-title">Контакты</h2>
+                <ul class="contacts__list">
+                    <li>ул. Хлебная, 12, Санкт-Петербург</li>
+                    <li>+7 (812) 555-01-42</li>
+                    <li>hello@teplyhleb.ru</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <span>© 2026 Булочная «Тёплый хлеб»</span>
+            <a href="#top">Наверх ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
